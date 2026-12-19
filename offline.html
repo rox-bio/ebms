@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Offline — EBMS</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 24px;
+      }
+      .card {
+        max-width: 420px;
+        background: #ffffff;
+        border-radius: 22px;
+        padding: 32px;
+        box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+        text-align: center;
+      }
+      h1 { font-size: 22px; margin: 0 0 8px; color: #0A3D91; }
+      p { font-size: 14px; color: #475569; line-height: 1.5; margin: 0 0 20px; }
+      button {
+        background: #0A3D91;
+        color: #fff;
+        border: none;
+        border-radius: 14px;
+        padding: 12px 22px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>You're offline</h1>
+      <p>EBMS needs a connection for live checkouts, returns, and OTP verification. Reconnect and try again.</p>
+      <button onclick="location.reload()">Retry connection</button>
+    </div>
+  </body>
+</html>
